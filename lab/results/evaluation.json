@@ -1,0 +1,138 @@
+{
+  "scenarios": [
+    {
+      "scenario": "PortScan",
+      "expected": "PortScan",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 12.2,
+      "alerts_by_class": {
+        "PortScan": 3,
+        "BruteForce": 1
+      }
+    },
+    {
+      "scenario": "SSH-Patator",
+      "expected": "BruteForce",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 12.6,
+      "alerts_by_class": {
+        "BruteForce": 3
+      }
+    },
+    {
+      "scenario": "FTP-Patator",
+      "expected": "BruteForce",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 22.1,
+      "alerts_by_class": {
+        "BruteForce": 2,
+        "DoS": 1
+      }
+    },
+    {
+      "scenario": "DoS slowloris",
+      "expected": "DoS",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.7,
+      "alerts_by_class": {
+        "DoS": 3,
+        "WebAttack": 2,
+        "DDoS": 1
+      }
+    },
+    {
+      "scenario": "DoS Hulk",
+      "expected": "DoS",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.2,
+      "alerts_by_class": {
+        "DDoS": 3,
+        "DoS": 3,
+        "WebAttack": 2
+      }
+    },
+    {
+      "scenario": "DDoS",
+      "expected": "DDoS",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.6,
+      "alerts_by_class": {
+        "DDoS": 9,
+        "DoS": 6,
+        "WebAttack": 7
+      }
+    },
+    {
+      "scenario": "Web Attack",
+      "expected": "WebAttack",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 19.0,
+      "alerts_by_class": {
+        "WebAttack": 2,
+        "DDoS": 2,
+        "DoS": 1,
+        "Bot": 1
+      }
+    },
+    {
+      "scenario": "Bot",
+      "expected": "Bot",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.2,
+      "alerts_by_class": {
+        "Bot": 2,
+        "Infiltration": 1
+      }
+    },
+    {
+      "scenario": "Infiltration",
+      "expected": "Infiltration",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.0,
+      "alerts_by_class": {
+        "Infiltration": 2,
+        "Heartbleed": 1
+      }
+    },
+    {
+      "scenario": "Heartbleed",
+      "expected": "Heartbleed",
+      "detected": true,
+      "class_correct": true,
+      "src_localised": true,
+      "victim_localised": true,
+      "seconds_to_detect": 11.4,
+      "alerts_by_class": {
+        "Heartbleed": 2
+      }
+    }
+  ],
+  "false_alerts": 0
+}

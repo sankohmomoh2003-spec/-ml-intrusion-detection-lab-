@@ -1,0 +1,36 @@
+# Isolated IDS lab. `internal: true` means NO route to the internet or the host LAN.
+name: idslab
+networks:
+  labnet:
+    driver: bridge
+    internal: true
+    ipam: {config: [{subnet: 172.30.0.0/24}]}
+
+services:
+  victim:
+    build: ./victim
+    hostname: victim
+    networks: {labnet: {ipv4_address: 172.30.0.10}}
+
+  sensor:                       # the IDS: sniffs the victim's interface, classifies flows, writes alerts
+    build: ./sensor
+    network_mode: "service:victim"
+    cap_add: [NET_RAW, NET_ADMIN]
+    volumes: ["..:/project"]
+    environment: {THRESHOLD: "0.80", MODEL_PATH: "/project/models/ids_model_finetuned.joblib"}
+    depends_on: [victim]
+
+  attacker1: &attacker
+    build: ./attacker
+    networks: {labnet: {ipv4_address: 172.30.0.21}}
+    depends_on: [victim]
+  attacker2:
+    <<: *attacker
+    networks: {labnet: {ipv4_address: 172.30.0.22}}
+  attacker3:
+    <<: *attacker
+    networks: {labnet: {ipv4_address: 172.30.0.23}}
+
+  client:                       # legitimate user generating background benign traffic
+    <<: *attacker
+    networks: {labnet: {ipv4_address: 172.30.0.30}}

@@ -1,0 +1,15 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    { "name": "1. Clean + split dataset", "type": "debugpy", "request": "launch", "cwd": "${workspaceFolder}",
+      "program": "preprocessing/01_clean_preprocess.py", "args": ["--data-dir", "Datasets", "--out-dir", "data_clean"], "console": "integratedTerminal" },
+    { "name": "2. Train models", "type": "debugpy", "request": "launch", "cwd": "${workspaceFolder}",
+      "program": "models/02_train.py", "args": ["--data-dir", "data_clean", "--out-dir", "models", "--top-k", "30"], "console": "integratedTerminal" },
+    { "name": "3. Fine-tune on lab data", "type": "debugpy", "request": "launch", "cwd": "${workspaceFolder}",
+      "program": "lab/retrain_with_lab_data.py", "console": "integratedTerminal" },
+    { "name": "4. Test model on lab samples", "type": "debugpy", "request": "launch", "cwd": "${workspaceFolder}",
+      "program": "test_model.py", "console": "integratedTerminal" },
+    { "name": "5. Score lab experiment", "type": "debugpy", "request": "launch", "cwd": "${workspaceFolder}",
+      "program": "lab/evaluate.py", "console": "integratedTerminal" }
+  ]
+}

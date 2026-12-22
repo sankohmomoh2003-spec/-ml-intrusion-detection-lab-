@@ -1,0 +1,12 @@
+{
+  "infiltration_eval_rows": 12,
+  "old_model_predictions_on_infiltration": {
+    "BENIGN": 9,
+    "DoS": 2,
+    "WebAttack": 1
+  },
+  "new_model_infiltration_f1": 0.42857142857142855,
+  "new_model_lab_macro_f1": 0.8968715943134814,
+  "new_model_original_test_macro_f1": 0.7931254870539481,
+  "new_model_infiltration_report": "              precision    recall  f1-score   support\n\n      BENIGN      0.000     0.000     0.000         0\nInfiltration      1.000     0.750     0.857        12\n\n    accuracy                          0.750        12\n   macro avg      0.500     0.375     0.429        12\nweighted avg      1.000     0.750     0.857        12\n"
+}

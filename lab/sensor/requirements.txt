@@ -1,0 +1,10 @@
+# scikit-learn/xgboost/joblib pinned to match the host venv that saved models/*.joblib (currently scikit-learn 1.10.0) (unpickling needs
+# matching estimator code). numpy/pandas/scipy left unpinned: 2.5.2/3.0.5 have no cp311 wheels
+# (this container runs Python 3.11, the host runs 3.14); recent 2.x/3.x minors are binary-compatible.
+numpy
+pandas
+scikit-learn==1.10.0
+scipy
+joblib==1.6.0
+xgboost==3.4.1
+cicflowmeter

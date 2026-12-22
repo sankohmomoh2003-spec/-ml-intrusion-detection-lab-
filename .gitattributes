@@ -1,0 +1,10 @@
+# Lab files run inside Linux containers: keep LF line endings even when checked out on Windows
+*.sh text eol=lf
+Dockerfile text eol=lf
+*.py text eol=lf
+*.yml text eol=lf
+*.txt text eol=lf
+*.docx binary
+*.pdf binary
+*.png binary
+*.joblib binary

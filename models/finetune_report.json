@@ -1,0 +1,13 @@
+{
+  "lab_eval_rows": 5750,
+  "before": {
+    "lab_macro_f1": 0.000962000962000962,
+    "original_test_macro_f1": 0.9247599038860397
+  },
+  "after": {
+    "lab_macro_f1": 0.9090223606240715,
+    "original_test_macro_f1": 0.9075105908950268
+  },
+  "before_report_on_lab_traffic": "              precision    recall  f1-score   support\n\n      BENIGN      0.004     1.000     0.009        25\n         Bot      0.000     0.000     0.000         3\n  BruteForce      0.000     0.000     0.000        23\n        DDoS      0.000     0.000     0.000      1049\n         DoS      0.000     0.000     0.000       988\n  Heartbleed      0.000     0.000     0.000         9\nInfiltration      0.000     0.000     0.000         4\n    PortScan      0.000     0.000     0.000      2991\n   WebAttack      0.000     0.000     0.000       658\n\n    accuracy                          0.004      5750\n   macro avg      0.000     0.111     0.001      5750\nweighted avg      0.000     0.004     0.000      5750\n",
+  "after_report_on_lab_traffic": "              precision    recall  f1-score   support\n\n      BENIGN      0.923     0.960     0.941        25\n         Bot      1.000     1.000     1.000         3\n  BruteForce      1.000     1.000     1.000        23\n        DDoS      0.816     0.833     0.825      1049\n         DoS      0.897     0.776     0.832       988\n  Heartbleed      1.000     1.000     1.000         9\nInfiltration      0.600     0.750     0.667         4\n    PortScan      1.000     1.000     1.000      2991\n   WebAttack      0.851     0.992     0.916       658\n\n    accuracy                          0.930      5750\n   macro avg      0.899     0.924     0.909      5750\nweighted avg      0.931     0.930     0.929      5750\n"
+}

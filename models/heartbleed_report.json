@@ -1,0 +1,10 @@
+{
+  "heartbleed_eval_rows": 12,
+  "old_model_predictions_on_heartbleed": {
+    "BENIGN": 12
+  },
+  "new_model_heartbleed_f1": 1.0,
+  "new_model_lab_macro_f1": 0.9087828424143655,
+  "new_model_original_test_macro_f1": 0.9067752620311875,
+  "new_model_heartbleed_report": "              precision    recall  f1-score   support\n\n  Heartbleed      1.000     1.000     1.000        12\n\n    accuracy                          1.000        12\n   macro avg      1.000     1.000     1.000        12\nweighted avg      1.000     1.000     1.000        12\n"
+}
